@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"name": "RESUME_BUILDER",
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"powershell.cwd": "RESUME_BUILDER"
+	}
+}
